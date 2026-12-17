@@ -1,0 +1,8 @@
+# Nur die fertige Seite veröffentlichen.
+# Quellen, Bau-Skripte und Zwischenstände bleiben lokal.
+*
+!.gitignore
+!README.md
+!index.html
+!katex/
+!katex/**
